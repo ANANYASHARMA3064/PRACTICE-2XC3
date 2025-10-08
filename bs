@@ -1,0 +1,13 @@
+#! /bin/bash
+for i in "$@"
+do
+	if [[ -d "$i" ]]
+	then
+		echo "dir"
+	elif [[ -f "$i" ]]
+	then
+		echo "file"
+	else
+		echo "does not exist"
+fi
+done

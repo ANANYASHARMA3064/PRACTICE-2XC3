@@ -1,0 +1,1 @@
+so tee in bash doesnt append it overwrites, it also requires input before the declaration of the iles you want to write into, it appends when you use the tag -a with it  

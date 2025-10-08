@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "hi $1 $3, may I call you $2"
